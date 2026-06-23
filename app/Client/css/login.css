@@ -1,0 +1,36 @@
+.centerBox {
+    width: 40vw;
+    min-width: 200px;
+
+    height: 20vh;
+    min-height: 75px;
+
+    background-color: rgb(100, 100, 100);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    input {
+        margin-left: 1vw;
+
+        width: 25vw;
+        min-width: 130px;
+
+        height: 6vh;
+        min-width: 20px;
+    }
+
+    #passwordButton {
+        margin-top: 3px;
+
+        width: 7vw;
+        min-width: 30px;
+    }
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
