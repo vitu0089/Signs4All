@@ -1,0 +1,12 @@
+{
+  "name": "signs4all",
+  "version": "1.0.0",
+  "description": "Sign replacement for WDS",
+  "license": "ISC",
+  "author": "Martin Vitus Petersen",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
